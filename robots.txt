@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dongjian1122.github.io/happy-diary-pages/sitemap.xml

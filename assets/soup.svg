@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 230" fill="none">
+ <defs>
+  <pattern id="cloth" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+    <rect width="24" height="24" fill="#fffbef"/><path d="M6 0v24M0 6h24" stroke="#e88f58" stroke-opacity=".4" stroke-width="11"/>
+  </pattern>
+  <linearGradient id="b" x2=".86" y2=".4"><stop stop-color="#fffdf0"/><stop offset=".7" stop-color="#ffefcd"/><stop offset="1" stop-color="#efc7a0"/></linearGradient>
+ </defs>
+ <path d="M10 159L178 123 275 181 98 224Z" fill="url(#cloth)" stroke="#efb28d" stroke-linejoin="round" stroke-width="2"/>
+ <ellipse cx="145" cy="177" rx="79" ry="19" fill="#9e4a22" opacity=".19"/>
+ <g stroke="#6e3821" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M104 166v13q37 18 83-1v-15" fill="#df8647"/>
+ <path d="M41 103q6 71 101 74 92-2 103-74Z" fill="url(#b)"/>
+ <ellipse cx="143" cy="101" rx="103" ry="36" fill="#fff6dc"/>
+ <path d="M49 115C63 80 218 67 238 114Q216 136 144 137T49 115Z" fill="#fbb442" stroke-width="2.8"/>
+ <path d="M51 130q37 27 97 25 56 0 89-24" stroke="#b95531" stroke-width="5"/>
+ <path d="M93 110q7-16 23-6l4 9-25 7zM158 99l16-7 13 10-17 10z" fill="#fff3d1" stroke="#b46b33" stroke-width="2.6"/>
+ <path d="M139 111q-26 0-21-19 17-4 21 19-1-22 20-25-1 23-20 25z" fill="#849347" stroke="#636328" stroke-width="2.7"/>
+ <path d="M182 122q8-16 22-13l6 6-14 6M71 112l9-3M146 122l11-3" stroke="#ee752f" stroke-width="5"/>
+ <path d="M73 41Q52 10 38 21q-9 8 2 16l54 46 17-4Z" fill="#bc7746"/><path d="M53 29l47 44" stroke="#f4b47c"/>
+ </g>
+ <g stroke="#ce6936" stroke-width="5.5" stroke-linecap="round">
+  <path d="M121 66c-15-19 18-23 3-43M153 60c-21-21 13-28 1-51M182 67c-14-19 18-22 6-40"/>
+ </g>
+ <path d="M225 43q-18-22-21-4-1 10 19 20 21-6 20-19-1-14-18 3Z" fill="#e76236"/>
+</svg>
